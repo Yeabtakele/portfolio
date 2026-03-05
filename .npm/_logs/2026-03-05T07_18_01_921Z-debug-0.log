@@ -1,0 +1,547 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.11.0
+2 info using node@v24.13.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/portfolio/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm install next@12
+8 verbose argv "install" "next@12" "--legacy-peer-deps"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-03-05T07_18_01_921Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-03-05T07_18_01_921Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:534773760 maxSize:133693440 maxEntrySize:66846720
+14 silly idealTree buildDeps
+15 silly fetch manifest next@12
+16 silly packumentCache full:https://registry.npmjs.org/next cache-miss
+17 http fetch GET 200 https://registry.npmjs.org/next 13918ms (cache updated)
+18 silly packumentCache full:https://registry.npmjs.org/next set size:undefined disposed:false
+19 silly placeDep ROOT next@12.3.7 REPLACE for: my-v0-project@0.1.0 want: 12
+20 silly fetch manifest postcss@8.4.14
+21 silly packumentCache full:https://registry.npmjs.org/postcss cache-miss
+22 silly fetch manifest @next/env@12.3.7
+23 silly packumentCache full:https://registry.npmjs.org/@next%2fenv cache-miss
+24 silly fetch manifest styled-jsx@5.0.7
+25 silly packumentCache full:https://registry.npmjs.org/styled-jsx cache-miss
+26 http fetch GET 200 https://registry.npmjs.org/styled-jsx 2489ms (cache revalidated)
+27 silly packumentCache full:https://registry.npmjs.org/styled-jsx set size:436113 disposed:false
+28 silly fetch manifest @swc/helpers@0.4.11
+29 silly packumentCache full:https://registry.npmjs.org/@swc%2fhelpers cache-miss
+30 http fetch GET 200 https://registry.npmjs.org/@swc%2fhelpers 1708ms (cache revalidated)
+31 silly packumentCache full:https://registry.npmjs.org/@swc%2fhelpers set size:678955 disposed:false
+32 silly fetch manifest use-sync-external-store@1.2.0
+33 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store cache-miss
+34 http fetch GET 200 https://registry.npmjs.org/postcss 5538ms (cache updated)
+35 silly packumentCache full:https://registry.npmjs.org/postcss set size:undefined disposed:false
+36 silly fetch manifest @next/swc-darwin-x64@12.3.4
+37 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 cache-miss
+38 http fetch GET 200 https://registry.npmjs.org/@next%2fenv 8351ms (cache updated)
+39 silly packumentCache full:https://registry.npmjs.org/@next%2fenv set size:undefined disposed:false
+40 silly fetch manifest @next/swc-freebsd-x64@12.3.4
+41 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-freebsd-x64 cache-miss
+42 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-freebsd-x64 8061ms (cache miss)
+43 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-freebsd-x64 set size:undefined disposed:false
+44 silly fetch manifest @next/swc-darwin-arm64@12.3.4
+45 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 cache-miss
+46 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-x64 12380ms (cache updated)
+47 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-x64 set size:undefined disposed:false
+48 silly fetch manifest @next/swc-android-arm64@12.3.4
+49 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-android-arm64 cache-miss
+50 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store 14176ms (cache updated)
+51 silly packumentCache full:https://registry.npmjs.org/use-sync-external-store set size:undefined disposed:false
+52 silly fetch manifest @next/swc-linux-x64-gnu@12.3.4
+53 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu cache-miss
+54 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-darwin-arm64 2319ms (cache updated)
+55 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-darwin-arm64 set size:undefined disposed:false
+56 silly fetch manifest @next/swc-linux-x64-musl@12.3.4
+57 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl cache-miss
+58 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-android-arm64 1355ms (cache revalidated)
+59 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-android-arm64 set size:1260478 disposed:false
+60 silly fetch manifest @next/swc-win32-x64-msvc@12.3.4
+61 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc cache-miss
+62 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-gnu 1631ms (cache updated)
+63 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-gnu set size:undefined disposed:false
+64 silly fetch manifest @next/swc-linux-arm64-gnu@12.3.4
+65 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu cache-miss
+66 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-x64-msvc 1437ms (cache updated)
+67 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-x64-msvc set size:undefined disposed:false
+68 silly fetch manifest @next/swc-win32-ia32-msvc@12.3.4
+69 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc cache-miss
+70 http fetch GET https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc attempt 1 failed with ETIMEDOUT
+71 silly fetch manifest @next/swc-android-arm-eabi@12.3.4
+72 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-android-arm-eabi cache-miss
+73 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu 19673ms (cache updated)
+74 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-gnu set size:undefined disposed:false
+75 silly fetch manifest @next/swc-linux-arm64-musl@12.3.4
+76 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl cache-miss
+77 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-android-arm-eabi 5021ms (cache miss)
+78 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-android-arm-eabi set size:undefined disposed:false
+79 silly fetch manifest @next/swc-win32-arm64-msvc@12.3.4
+80 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc cache-miss
+81 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc 1963ms (cache updated)
+82 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-arm64-msvc set size:undefined disposed:false
+83 silly fetch manifest @next/swc-linux-arm-gnueabihf@12.3.4
+84 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm-gnueabihf cache-miss
+85 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm64-musl 4081ms (cache updated)
+86 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm64-musl set size:undefined disposed:false
+87 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-arm-gnueabihf 1123ms (cache miss)
+88 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-arm-gnueabihf set size:undefined disposed:false
+89 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc 27288ms attempt #2 (cache miss)
+90 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-win32-ia32-msvc set size:undefined disposed:false
+91 silly fetch manifest @next/swc-linux-x64-musl@12.3.4
+92 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl cache-miss
+93 http fetch GET 200 https://registry.npmjs.org/@next%2fswc-linux-x64-musl 651ms (cache updated)
+94 silly packumentCache full:https://registry.npmjs.org/@next%2fswc-linux-x64-musl set size:undefined disposed:false
+95 silly placeDep ROOT @next/env@12.3.7 OK for: next@12.3.7 want: 12.3.7
+96 silly placeDep ROOT @next/swc-android-arm-eabi@12.3.4 OK for: next@12.3.7 want: 12.3.4
+97 silly placeDep ROOT @next/swc-android-arm64@12.3.4 OK for: next@12.3.7 want: 12.3.4
+98 silly placeDep ROOT @next/swc-darwin-arm64@12.3.4 OK for: next@12.3.7 want: 12.3.4
+99 silly placeDep ROOT @next/swc-darwin-x64@12.3.4 OK for: next@12.3.7 want: 12.3.4
+100 silly placeDep ROOT @next/swc-freebsd-x64@12.3.4 OK for: next@12.3.7 want: 12.3.4
+101 silly placeDep ROOT @next/swc-linux-arm-gnueabihf@12.3.4 OK for: next@12.3.7 want: 12.3.4
+102 silly placeDep ROOT @next/swc-linux-arm64-gnu@12.3.4 OK for: next@12.3.7 want: 12.3.4
+103 silly placeDep ROOT @next/swc-linux-arm64-musl@12.3.4 OK for: next@12.3.7 want: 12.3.4
+104 silly placeDep ROOT @next/swc-linux-x64-gnu@12.3.4 OK for: next@12.3.7 want: 12.3.4
+105 silly placeDep ROOT @next/swc-linux-x64-musl@12.3.4 OK for: next@12.3.7 want: 12.3.4
+106 silly placeDep ROOT @next/swc-win32-arm64-msvc@12.3.4 OK for: next@12.3.7 want: 12.3.4
+107 silly placeDep ROOT @next/swc-win32-ia32-msvc@12.3.4 OK for: next@12.3.7 want: 12.3.4
+108 silly placeDep ROOT @next/swc-win32-x64-msvc@12.3.4 OK for: next@12.3.7 want: 12.3.4
+109 silly placeDep ROOT @swc/helpers@0.4.11 OK for: next@12.3.7 want: 0.4.11
+110 silly placeDep node_modules/next postcss@8.4.14 OK for: next@12.3.7 want: 8.4.14
+111 silly placeDep ROOT styled-jsx@5.0.7 OK for: next@12.3.7 want: 5.0.7
+112 silly placeDep node_modules/next use-sync-external-store@1.2.0 OK for: next@12.3.7 want: 1.2.0
+113 silly reify mark retired [
+113 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/@img/colour'
+113 silly reify ]
+114 silly reify mark retired [ '/data/data/com.termux/files/home/portfolio/node_modules/@next/env' ]
+115 silly reify mark retired [
+115 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/@swc/helpers'
+115 silly reify ]
+116 silly reify mark retired [
+116 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/client-only'
+116 silly reify ]
+117 silly reify mark retired [
+117 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/detect-libc'
+117 silly reify ]
+118 silly reify mark retired [
+118 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/next',
+118 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/.bin/next'
+118 silly reify ]
+119 silly reify mark retired [
+119 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/semver',
+119 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/.bin/semver'
+119 silly reify ]
+120 silly reify mark retired [ '/data/data/com.termux/files/home/portfolio/node_modules/sharp' ]
+121 silly reify mark retired [
+121 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/styled-jsx'
+121 silly reify ]
+122 silly reify moves {
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/@img/colour': '/data/data/com.termux/files/home/portfolio/node_modules/@img/.colour-lyHHeAzb',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/@next/env': '/data/data/com.termux/files/home/portfolio/node_modules/@next/.env-GInqp0KT',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/@swc/helpers': '/data/data/com.termux/files/home/portfolio/node_modules/@swc/.helpers-xW9J7svO',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/client-only': '/data/data/com.termux/files/home/portfolio/node_modules/.client-only-qtZPQZFc',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/detect-libc': '/data/data/com.termux/files/home/portfolio/node_modules/.detect-libc-evGK5hi5',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/next': '/data/data/com.termux/files/home/portfolio/node_modules/.next-ClLcriUJ',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/.bin/next': '/data/data/com.termux/files/home/portfolio/node_modules/.bin/.next-UzZgv2ub',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/semver': '/data/data/com.termux/files/home/portfolio/node_modules/.semver-GqwE4HKX',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/.bin/semver': '/data/data/com.termux/files/home/portfolio/node_modules/.bin/.semver-ZyyZXLpT',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/sharp': '/data/data/com.termux/files/home/portfolio/node_modules/.sharp-TvB8JIfJ',
+122 silly reify   '/data/data/com.termux/files/home/portfolio/node_modules/styled-jsx': '/data/data/com.termux/files/home/portfolio/node_modules/.styled-jsx-r9Uyuyxw'
+122 silly reify }
+123 silly audit bulk request {
+123 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+123 silly audit   '@babel/runtime': [ '7.28.6' ],
+123 silly audit   '@date-fns/tz': [ '1.4.1' ],
+123 silly audit   '@floating-ui/core': [ '1.7.5' ],
+123 silly audit   '@floating-ui/dom': [ '1.7.6' ],
+123 silly audit   '@floating-ui/react-dom': [ '2.1.8' ],
+123 silly audit   '@floating-ui/utils': [ '0.2.11' ],
+123 silly audit   '@hookform/resolvers': [ '3.10.0' ],
+123 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+123 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+123 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+123 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+123 silly audit   '@noble/hashes': [ '2.0.1' ],
+123 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+123 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+123 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+123 silly audit   '@otplib/core': [ '13.3.0' ],
+123 silly audit   '@otplib/hotp': [ '13.3.0' ],
+123 silly audit   '@otplib/plugin-base32-scure': [ '13.3.0' ],
+123 silly audit   '@otplib/plugin-crypto-noble': [ '13.3.0' ],
+123 silly audit   '@otplib/totp': [ '13.3.0' ],
+123 silly audit   '@otplib/uri': [ '13.3.0' ],
+123 silly audit   '@playwright/test': [ '1.58.2' ],
+123 silly audit   '@radix-ui/number': [ '1.1.0' ],
+123 silly audit   '@radix-ui/primitive': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-accordion': [ '1.2.2' ],
+123 silly audit   '@radix-ui/react-alert-dialog': [ '1.1.4' ],
+123 silly audit   '@radix-ui/react-arrow': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-aspect-ratio': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-avatar': [ '1.1.2' ],
+123 silly audit   '@radix-ui/react-checkbox': [ '1.1.3' ],
+123 silly audit   '@radix-ui/react-collapsible': [ '1.1.2' ],
+123 silly audit   '@radix-ui/react-collection': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-compose-refs': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-context': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-context-menu': [ '2.2.4' ],
+123 silly audit   '@radix-ui/react-dialog': [ '1.1.4' ],
+123 silly audit   '@radix-ui/react-direction': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-dismissable-layer': [ '1.1.3' ],
+123 silly audit   '@radix-ui/react-dropdown-menu': [ '2.1.4' ],
+123 silly audit   '@radix-ui/react-focus-guards': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-focus-scope': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-hover-card': [ '1.1.4' ],
+123 silly audit   '@radix-ui/react-id': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-label': [ '2.1.1' ],
+123 silly audit   '@radix-ui/react-menu': [ '2.1.4' ],
+123 silly audit   '@radix-ui/react-menubar': [ '1.1.4' ],
+123 silly audit   '@radix-ui/react-navigation-menu': [ '1.2.3' ],
+123 silly audit   '@radix-ui/react-popover': [ '1.1.4' ],
+123 silly audit   '@radix-ui/react-popper': [ '1.2.1' ],
+123 silly audit   '@radix-ui/react-portal': [ '1.1.3' ],
+123 silly audit   '@radix-ui/react-presence': [ '1.1.2' ],
+123 silly audit   '@radix-ui/react-primitive': [ '2.0.1' ],
+123 silly audit   '@radix-ui/react-progress': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-radio-group': [ '1.2.2' ],
+123 silly audit   '@radix-ui/react-roving-focus': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-scroll-area': [ '1.2.2' ],
+123 silly audit   '@radix-ui/react-select': [ '2.1.4' ],
+123 silly audit   '@radix-ui/react-separator': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-slider': [ '1.2.2' ],
+123 silly audit   '@radix-ui/react-slot': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-switch': [ '1.1.2' ],
+123 silly audit   '@radix-ui/react-tabs': [ '1.1.2' ],
+123 silly audit   '@radix-ui/react-toast': [ '1.2.4' ],
+123 silly audit   '@radix-ui/react-toggle': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-toggle-group': [ '1.1.1' ],
+123 silly audit   '@radix-ui/react-tooltip': [ '1.1.6' ],
+123 silly audit   '@radix-ui/react-use-callback-ref': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-use-controllable-state': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-use-escape-keydown': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-use-layout-effect': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-use-previous': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-use-rect': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-use-size': [ '1.1.0' ],
+123 silly audit   '@radix-ui/react-visually-hidden': [ '1.1.1' ],
+123 silly audit   '@radix-ui/rect': [ '1.1.0' ],
+123 silly audit   '@scure/base': [ '2.0.0' ],
+123 silly audit   '@tabby_ai/hijri-converter': [ '1.0.5' ],
+123 silly audit   '@types/d3-array': [ '3.2.2' ],
+123 silly audit   '@types/d3-color': [ '3.1.3' ],
+123 silly audit   '@types/d3-ease': [ '3.0.2' ],
+123 silly audit   '@types/d3-interpolate': [ '3.0.4' ],
+123 silly audit   '@types/d3-path': [ '3.1.1' ],
+123 silly audit   '@types/d3-scale': [ '4.0.9' ],
+123 silly audit   '@types/d3-shape': [ '3.1.8' ],
+123 silly audit   '@types/d3-time': [ '3.0.4' ],
+123 silly audit   '@types/d3-timer': [ '3.0.2' ],
+123 silly audit   '@types/node': [ '22.19.13' ],
+123 silly audit   '@types/react': [ '19.2.14' ],
+123 silly audit   '@types/react-dom': [ '19.2.3' ],
+123 silly audit   'any-promise': [ '1.3.0' ],
+123 silly audit   anymatch: [ '3.1.3' ],
+123 silly audit   picomatch: [ '2.3.1', '4.0.3' ],
+123 silly audit   arg: [ '5.0.2' ],
+123 silly audit   'aria-hidden': [ '1.2.6' ],
+123 silly audit   autoprefixer: [ '10.4.27' ],
+123 silly audit   'baseline-browser-mapping': [ '2.10.0' ],
+123 silly audit   bcryptjs: [ '3.0.3' ],
+123 silly audit   'binary-extensions': [ '2.3.0' ],
+123 silly audit   braces: [ '3.0.3' ],
+123 silly audit   browserslist: [ '4.28.1' ],
+123 silly audit   'camelcase-css': [ '2.0.1' ],
+123 silly audit   'caniuse-lite': [ '1.0.30001774' ],
+123 silly audit   chokidar: [ '3.6.0' ],
+123 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+123 silly audit   'class-variance-authority': [ '0.7.1' ],
+123 silly audit   clsx: [ '2.1.1' ],
+123 silly audit   cmdk: [ '1.0.4' ],
+123 silly audit   commander: [ '4.1.1' ],
+123 silly audit   cssesc: [ '3.0.0' ],
+123 silly audit   csstype: [ '3.2.3' ],
+123 silly audit   'd3-array': [ '3.2.4' ],
+123 silly audit   'd3-color': [ '3.1.0' ],
+123 silly audit   'd3-ease': [ '3.0.1' ],
+123 silly audit   'd3-format': [ '3.1.2' ],
+123 silly audit   'd3-interpolate': [ '3.0.1' ],
+123 silly audit   'd3-path': [ '3.1.0' ],
+123 silly audit   'd3-scale': [ '4.0.2' ],
+123 silly audit   'd3-shape': [ '3.2.0' ],
+123 silly audit   'd3-time': [ '3.1.0' ],
+123 silly audit   'd3-time-format': [ '4.1.0' ],
+123 silly audit   'd3-timer': [ '3.0.1' ],
+123 silly audit   'date-fns': [ '3.6.0', '4.1.0' ],
+123 silly audit   'date-fns-jalali': [ '4.1.0-0' ],
+123 silly audit   'decimal.js-light': [ '2.5.1' ],
+123 silly audit   'detect-node-es': [ '1.1.0' ],
+123 silly audit   didyoumean: [ '1.2.2' ],
+123 silly audit   dlv: [ '1.1.3' ],
+123 silly audit   'dom-helpers': [ '5.2.1' ],
+123 silly audit   'electron-to-chromium': [ '1.5.302' ],
+123 silly audit   'embla-carousel': [ '8.5.1' ],
+123 silly audit   'embla-carousel-react': [ '8.5.1' ],
+123 silly audit   'embla-carousel-reactive-utils': [ '8.5.1' ],
+123 silly audit   escalade: [ '3.2.0' ],
+123 silly audit   eventemitter3: [ '4.0.7' ],
+123 silly audit   'fast-equals': [ '5.4.0' ],
+123 silly audit   'fast-glob': [ '3.3.3' ],
+123 silly audit   fastq: [ '1.20.1' ],
+123 silly audit   fdir: [ '6.5.0' ],
+123 silly audit   'fill-range': [ '7.1.1' ],
+123 silly audit   'fraction.js': [ '5.3.4' ],
+123 silly audit   fsevents: [ '2.3.3', '2.3.2' ],
+123 silly audit   'function-bind': [ '1.1.2' ],
+123 silly audit   'get-nonce': [ '1.0.1' ],
+123 silly audit   hasown: [ '2.0.2' ],
+123 silly audit   'input-otp': [ '1.4.1' ],
+123 silly audit   internmap: [ '2.0.3' ],
+123 silly audit   'is-binary-path': [ '2.1.0' ],
+123 silly audit   'is-core-module': [ '2.16.1' ],
+123 silly audit   'is-extglob': [ '2.1.1' ],
+123 silly audit   'is-glob': [ '4.0.3' ],
+123 silly audit   'is-number': [ '7.0.0' ],
+123 silly audit   jiti: [ '1.21.7' ],
+123 silly audit   jose: [ '6.1.3' ],
+123 silly audit   'js-tokens': [ '4.0.0' ],
+123 silly audit   lilconfig: [ '3.1.3' ],
+123 silly audit   'lines-and-columns': [ '1.2.4' ],
+123 silly audit   lodash: [ '4.17.23' ],
+123 silly audit   'loose-envify': [ '1.4.0' ],
+123 silly audit   'lucide-react': [ '0.454.0' ],
+123 silly audit   merge2: [ '1.4.1' ],
+123 silly audit   micromatch: [ '4.0.8' ],
+123 silly audit   mz: [ '2.7.0' ],
+123 silly audit   nanoid: [ '3.3.11' ],
+123 silly audit   'next-themes': [ '0.4.6' ],
+123 silly audit   postcss: [ '8.5.6', '8.4.14' ],
+123 silly audit   'node-releases': [ '2.0.27' ],
+123 silly audit   nodemailer: [ '8.0.1' ],
+123 silly audit   'normalize-path': [ '3.0.0' ],
+123 silly audit   'object-assign': [ '4.1.1' ],
+123 silly audit   'object-hash': [ '3.0.0' ],
+123 silly audit   otplib: [ '13.3.0' ],
+123 silly audit   'path-parse': [ '1.0.7' ],
+123 silly audit   pg: [ '8.19.0' ],
+123 silly audit   'pg-cloudflare': [ '1.3.0' ],
+123 silly audit   'pg-connection-string': [ '2.11.0' ],
+123 silly audit   'pg-int8': [ '1.0.1' ],
+123 silly audit   'pg-pool': [ '3.12.0' ],
+123 silly audit   'pg-protocol': [ '1.12.0' ],
+123 silly audit   'pg-types': [ '2.2.0' ],
+123 silly audit   pgpass: [ '1.0.5' ],
+123 silly audit   picocolors: [ '1.1.1' ],
+123 silly audit   pify: [ '2.3.0' ],
+123 silly audit   pirates: [ '4.0.7' ],
+123 silly audit   playwright: [ '1.58.2' ],
+123 silly audit   'playwright-core': [ '1.58.2' ],
+123 silly audit   'postcss-import': [ '15.1.0' ],
+123 silly audit   'postcss-js': [ '4.1.0' ],
+123 silly audit   'postcss-load-config': [ '6.0.1' ],
+123 silly audit   'postcss-nested': [ '6.2.0' ],
+123 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+123 silly audit   'postcss-value-parser': [ '4.2.0' ],
+123 silly audit   'postgres-array': [ '2.0.0' ],
+123 silly audit   'postgres-bytea': [ '1.0.1' ],
+123 silly audit   'postgres-date': [ '1.0.7' ],
+123 silly audit   'postgres-interval': [ '1.2.0' ],
+123 silly audit   'prop-types': [ '15.8.1' ],
+123 silly audit   'react-is': [ '16.13.1', '18.3.1' ],
+123 silly audit   'qrcode.react': [ '4.2.0' ],
+123 silly audit   'queue-microtask': [ '1.2.3' ],
+123 silly audit   react: [ '18.3.1' ],
+123 silly audit   'react-day-picker': [ '9.14.0' ],
+123 silly audit   'react-dom': [ '18.3.1' ],
+123 silly audit   'react-hook-form': [ '7.71.2' ],
+123 silly audit   'react-remove-scroll': [ '2.7.2' ],
+123 silly audit   'react-remove-scroll-bar': [ '2.3.8' ],
+123 silly audit   'react-resizable-panels': [ '2.1.9' ],
+123 silly audit   'react-smooth': [ '4.0.4' ],
+123 silly audit   'react-style-singleton': [ '2.2.3' ],
+123 silly audit   'react-transition-group': [ '4.4.5' ],
+123 silly audit   'read-cache': [ '1.0.0' ],
+123 silly audit   readdirp: [ '3.6.0' ],
+123 silly audit   recharts: [ '2.15.0' ],
+123 silly audit   'recharts-scale': [ '0.4.5' ],
+123 silly audit   resolve: [ '1.22.11' ],
+123 silly audit   reusify: [ '1.1.0' ],
+123 silly audit   'run-parallel': [ '1.2.0' ],
+123 silly audit   scheduler: [ '0.23.2' ],
+123 silly audit   sonner: [ '1.7.4' ],
+123 silly audit   'source-map-js': [ '1.2.1' ],
+123 silly audit   split2: [ '4.2.0' ],
+123 silly audit   sucrase: [ '3.35.1' ],
+123 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+123 silly audit   'tailwind-merge': [ '2.6.1' ],
+123 silly audit   tailwindcss: [ '3.4.19' ],
+123 silly audit   'tailwindcss-animate': [ '1.0.7' ],
+123 silly audit   thenify: [ '3.3.1' ],
+123 silly audit   'thenify-all': [ '1.6.0' ],
+123 silly audit   'tiny-invariant': [ '1.3.3' ],
+123 silly audit   tinyglobby: [ '0.2.15' ],
+123 silly audit   'to-regex-range': [ '5.0.1' ],
+123 silly audit   'ts-interface-checker': [ '0.1.13' ],
+123 silly audit   tslib: [ '2.8.1' ],
+123 silly audit   typescript: [ '5.9.3' ],
+123 silly audit   'undici-types': [ '6.21.0' ],
+123 silly audit   'update-browserslist-db': [ '1.2.3' ],
+123 silly audit   'use-callback-ref': [ '1.3.3' ],
+123 silly audit   'use-sidecar': [ '1.1.3' ],
+123 silly audit   'use-sync-external-store': [ '1.6.0', '1.2.0' ],
+123 silly audit   'util-deprecate': [ '1.0.2' ],
+123 silly audit   vaul: [ '0.9.9' ],
+123 silly audit   'victory-vendor': [ '36.9.2' ],
+123 silly audit   xtend: [ '4.0.2' ],
+123 silly audit   zod: [ '3.25.76' ],
+123 silly audit   next: [ '12.3.7' ],
+123 silly audit   '@next/env': [ '12.3.7' ],
+123 silly audit   '@next/swc-android-arm-eabi': [ '12.3.4' ],
+123 silly audit   '@next/swc-android-arm64': [ '12.3.4' ],
+123 silly audit   '@next/swc-darwin-arm64': [ '12.3.4' ],
+123 silly audit   '@next/swc-darwin-x64': [ '12.3.4' ],
+123 silly audit   '@next/swc-freebsd-x64': [ '12.3.4' ],
+123 silly audit   '@next/swc-linux-arm-gnueabihf': [ '12.3.4' ],
+123 silly audit   '@next/swc-linux-arm64-gnu': [ '12.3.4' ],
+123 silly audit   '@next/swc-linux-arm64-musl': [ '12.3.4' ],
+123 silly audit   '@next/swc-linux-x64-gnu': [ '12.3.4' ],
+123 silly audit   '@next/swc-linux-x64-musl': [ '12.3.4' ],
+123 silly audit   '@next/swc-win32-arm64-msvc': [ '12.3.4' ],
+123 silly audit   '@next/swc-win32-ia32-msvc': [ '12.3.4' ],
+123 silly audit   '@next/swc-win32-x64-msvc': [ '12.3.4' ],
+123 silly audit   '@swc/helpers': [ '0.4.11' ],
+123 silly audit   'styled-jsx': [ '5.0.7' ]
+123 silly audit }
+124 http cache styled-jsx@https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.0.7.tgz 2ms (cache hit)
+125 http cache next@https://registry.npmjs.org/next/-/next-12.3.7.tgz 0ms (cache hit)
+126 http cache @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.4.11.tgz 0ms (cache hit)
+127 http cache @next/env@https://registry.npmjs.org/@next/env/-/env-12.3.7.tgz 1ms (cache hit)
+128 http cache use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.2.0.tgz 0ms (cache hit)
+129 http cache postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.14.tgz 1ms (cache hit)
+130 http cache @next/swc-android-arm64@https://registry.npmjs.org/@next/swc-android-arm64/-/swc-android-arm64-12.3.4.tgz 0ms (cache hit)
+131 silly tarball no local data for styled-jsx@https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.0.7.tgz. Extracting by manifest.
+132 silly tarball no local data for next@https://registry.npmjs.org/next/-/next-12.3.7.tgz. Extracting by manifest.
+133 silly tarball no local data for @swc/helpers@https://registry.npmjs.org/@swc/helpers/-/helpers-0.4.11.tgz. Extracting by manifest.
+134 silly tarball no local data for @next/env@https://registry.npmjs.org/@next/env/-/env-12.3.7.tgz. Extracting by manifest.
+135 silly tarball no local data for use-sync-external-store@https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.2.0.tgz. Extracting by manifest.
+136 silly tarball no local data for postcss@https://registry.npmjs.org/postcss/-/postcss-8.4.14.tgz. Extracting by manifest.
+137 silly tarball no local data for @next/swc-android-arm64@https://registry.npmjs.org/@next/swc-android-arm64/-/swc-android-arm64-12.3.4.tgz. Extracting by manifest.
+138 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 471ms
+139 silly audit report {
+139 silly audit report   postcss: [
+139 silly audit report     {
+139 silly audit report       id: 1109574,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-7fh5-64p2-3v2j',
+139 silly audit report       title: 'PostCSS line return parsing error',
+139 silly audit report       severity: 'moderate',
+139 silly audit report       vulnerable_versions: '<8.4.31',
+139 silly audit report       cwe: [Array],
+139 silly audit report       cvss: [Object]
+139 silly audit report     }
+139 silly audit report   ],
+139 silly audit report   next: [
+139 silly audit report     {
+139 silly audit report       id: 1100421,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-g77x-44xx-532m',
+139 silly audit report       title: 'Denial of Service condition in Next.js image optimization',
+139 silly audit report       severity: 'moderate',
+139 silly audit report       vulnerable_versions: '>=10.0.0 <14.2.7',
+139 silly audit report       cwe: [Array],
+139 silly audit report       cvss: [Object]
+139 silly audit report     },
+139 silly audit report     {
+139 silly audit report       id: 1107226,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-g5qg-72qw-gw5v',
+139 silly audit report       title: 'Next.js Affected by Cache Key Confusion for Image Optimization API Routes',
+139 silly audit report       severity: 'moderate',
+139 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.31',
+139 silly audit report       cwe: [Array],
+139 silly audit report       cvss: [Object]
+139 silly audit report     },
+139 silly audit report     {
+139 silly audit report       id: 1107420,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-7gfc-8cq8-jh5f',
+139 silly audit report       title: 'Next.js authorization bypass vulnerability',
+139 silly audit report       severity: 'high',
+139 silly audit report       vulnerable_versions: '>=9.5.5 <14.2.15',
+139 silly audit report       cwe: [Array],
+139 silly audit report       cvss: [Object]
+139 silly audit report     },
+139 silly audit report     {
+139 silly audit report       id: 1107512,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-4342-x723-ch2f',
+139 silly audit report       title: 'Next.js Improper Middleware Redirect Handling Leads to SSRF',
+139 silly audit report       severity: 'moderate',
+139 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.32',
+139 silly audit report       cwe: [Array],
+139 silly audit report       cvss: [Object]
+139 silly audit report     },
+139 silly audit report     {
+139 silly audit report       id: 1107513,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-xv57-4mr9-wg8v',
+139 silly audit report       title: 'Next.js Content Injection Vulnerability for Image Optimization',
+139 silly audit report       severity: 'moderate',
+139 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.31',
+139 silly audit report       cwe: [Array],
+139 silly audit report       cvss: [Object]
+139 silly audit report     },
+139 silly audit report     {
+139 silly audit report       id: 1108291,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-qpjv-v59x-3qc4',
+139 silly audit report       title: 'Next.js Race Condition to Cache Poisoning',
+139 silly audit report       severity: 'low',
+139 silly audit report       vulnerable_versions: '>=0.9.9 <14.2.24',
+139 silly audit report       cwe: [Array],
+139 silly audit report       cvss: [Object]
+139 silly audit report     },
+139 silly audit report     {
+139 silly audit report       id: 1112593,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-9g9p-9gw9-jx7f',
+139 silly audit report       title: 'Next.js self-hosted applications vulnerable to DoS via Image Optimizer remotePatterns configuration',
+139 silly audit report       severity: 'moderate',
+139 silly audit report       vulnerable_versions: '>=10.0.0 <15.5.10',
+139 silly audit report       cwe: [Array],
+139 silly audit report       cvss: [Object]
+139 silly audit report     },
+139 silly audit report     {
+139 silly audit report       id: 1094729,
+139 silly audit report       url: 'https://github.com/advisories/GHSA-c59h-r6p8-q9wc',
+139 silly audit report       title: 'Next.js missing cache-control header may lead to CDN caching empty reply',
+139 silly audit report       severity: 'low',
+139 silly audit report       vulnerable_versions: '>=0.9.9 <13.4.20-canary.13',
+139 silly audit report       cwe: [],
+139 silly audit report       cvss: [Object]
+139 silly audit report     }
+139 silly audit report   ]
+139 silly audit report }
+140 silly packumentCache corgi:https://registry.npmjs.org/postcss cache-miss
+141 silly packumentCache corgi:https://registry.npmjs.org/next cache-miss
+142 http fetch GET 200 https://registry.npmjs.org/postcss 597ms (cache miss)
+143 silly packumentCache corgi:https://registry.npmjs.org/postcss set size:undefined disposed:false
+144 http fetch GET 200 https://registry.npmjs.org/@next/env/-/env-12.3.7.tgz 1485ms (cache miss)
+145 http fetch GET 200 https://registry.npmjs.org/styled-jsx/-/styled-jsx-5.0.7.tgz 1640ms (cache miss)
+146 http fetch GET 200 https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.2.0.tgz 1767ms (cache miss)
+147 http fetch GET 200 https://registry.npmjs.org/postcss/-/postcss-8.4.14.tgz 2404ms (cache miss)
+148 http fetch GET 200 https://registry.npmjs.org/@swc/helpers/-/helpers-0.4.11.tgz 3420ms (cache miss)
+149 http fetch GET 200 https://registry.npmjs.org/next/-/next-12.3.7.tgz 23069ms (cache miss)
+150 http fetch GET 200 https://registry.npmjs.org/next 29220ms (cache updated)
+151 silly packumentCache corgi:https://registry.npmjs.org/next set size:undefined disposed:false
+152 http fetch GET 200 https://registry.npmjs.org/@next/swc-android-arm64/-/swc-android-arm64-12.3.4.tgz 61994ms (cache miss)
+153 silly ADD node_modules/@next/swc-android-arm64
+154 silly CHANGE node_modules/styled-jsx
+155 silly REMOVE node_modules/sharp
+156 silly REMOVE node_modules/semver
+157 silly CHANGE node_modules/next
+158 silly ADD node_modules/next/node_modules/use-sync-external-store
+159 silly CHANGE node_modules/next/node_modules/postcss
+160 silly REMOVE node_modules/detect-libc
+161 silly REMOVE node_modules/client-only
+162 silly CHANGE node_modules/@swc/helpers
+163 silly CHANGE node_modules/@next/env
+164 silly REMOVE node_modules/@img/colour
+165 verbose cwd /data/data/com.termux/files/home/portfolio
+166 verbose os Linux 4.9.227-perf-23850358
+167 verbose node v24.13.0
+168 verbose npm  v11.11.0
+169 verbose exit 0
+170 info ok

@@ -1,0 +1,127 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.11.0
+2 info using node@v24.13.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/portfolio/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm install react-day-picker@latest
+8 verbose argv "install" "react-day-picker@latest"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2026-03-05T06_43_15_969Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2026-03-05T06_43_15_969Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:534773760 maxSize:133693440 maxEntrySize:66846720
+14 silly packumentCache corgi:https://registry.npmjs.org/react-day-picker cache-miss
+15 http cache https://registry.npmjs.org/react-day-picker 969ms (cache hit)
+16 silly packumentCache corgi:https://registry.npmjs.org/react-day-picker set size:545404 disposed:false
+17 silly idealTree buildDeps
+18 silly fetch manifest react-day-picker@9.14.0
+19 silly packumentCache full:https://registry.npmjs.org/react-day-picker cache-miss
+20 http cache https://registry.npmjs.org/react-day-picker 65ms (cache hit)
+21 silly packumentCache full:https://registry.npmjs.org/react-day-picker set size:1119685 disposed:false
+22 silly fetch manifest react@^19
+23 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/react 1138ms (cache revalidated)
+25 silly packumentCache full:https://registry.npmjs.org/react set size:6531716 disposed:false
+26 silly placeDep ROOT react-day-picker@9.14.0 REPLACE for: my-v0-project@0.1.0 want: 9.14.0
+27 silly fetch manifest @date-fns/tz@^1.4.1
+28 silly packumentCache full:https://registry.npmjs.org/@date-fns%2ftz cache-miss
+29 silly fetch manifest @tabby_ai/hijri-converter@1.0.5
+30 silly packumentCache full:https://registry.npmjs.org/@tabby_ai%2fhijri-converter cache-miss
+31 silly fetch manifest date-fns@^4.1.0
+32 silly packumentCache full:https://registry.npmjs.org/date-fns cache-miss
+33 http cache https://registry.npmjs.org/@date-fns%2ftz 90ms (cache hit)
+34 silly packumentCache full:https://registry.npmjs.org/@date-fns%2ftz set size:62103 disposed:false
+35 silly fetch manifest date-fns-jalali@4.1.0-0
+36 silly packumentCache full:https://registry.npmjs.org/date-fns-jalali cache-miss
+37 http cache https://registry.npmjs.org/@tabby_ai%2fhijri-converter 130ms (cache hit)
+38 silly packumentCache full:https://registry.npmjs.org/@tabby_ai%2fhijri-converter set size:6877 disposed:false
+39 http cache https://registry.npmjs.org/date-fns 181ms (cache hit)
+40 silly packumentCache full:https://registry.npmjs.org/date-fns set size:3443779 disposed:false
+41 http cache https://registry.npmjs.org/date-fns-jalali 383ms (cache hit)
+42 silly packumentCache full:https://registry.npmjs.org/date-fns-jalali set size:1845028 disposed:false
+43 silly fetch manifest picomatch@^3 || ^4
+44 silly packumentCache full:https://registry.npmjs.org/picomatch cache-miss
+45 http fetch GET 200 https://registry.npmjs.org/picomatch 127ms (cache revalidated)
+46 silly packumentCache full:https://registry.npmjs.org/picomatch set size:118818 disposed:false
+47 silly placeDep ROOT picomatch@4.0.3 REPLACE for: fdir@6.5.0 want: ^3 || ^4
+48 silly fetch manifest picomatch@^2.0.4
+49 silly packumentCache full:https://registry.npmjs.org/picomatch cache-hit
+50 silly placeDep node_modules/anymatch picomatch@2.3.1 OK for: anymatch@3.1.3 want: ^2.0.4
+51 silly fetch manifest picomatch@^2.3.1
+52 silly packumentCache full:https://registry.npmjs.org/picomatch cache-hit
+53 silly placeDep node_modules/micromatch picomatch@2.3.1 OK for: micromatch@4.0.8 want: ^2.3.1
+54 silly placeDep ROOT @date-fns/tz@1.4.1 OK for: react-day-picker@9.14.0 want: ^1.4.1
+55 silly placeDep ROOT @tabby_ai/hijri-converter@1.0.5 OK for: react-day-picker@9.14.0 want: 1.0.5
+56 silly placeDep node_modules/react-day-picker date-fns@4.1.0 OK for: react-day-picker@9.14.0 want: ^4.1.0
+57 silly placeDep ROOT date-fns-jalali@4.1.0-0 OK for: react-day-picker@9.14.0 want: 4.1.0-0
+58 silly fetch manifest picomatch@^2.2.1
+59 silly packumentCache full:https://registry.npmjs.org/picomatch cache-hit
+60 silly placeDep node_modules/readdirp picomatch@2.3.1 OK for: readdirp@3.6.0 want: ^2.2.1
+61 silly fetch manifest react@^16.8 || ^17.0 || ^18.0
+62 silly packumentCache full:https://registry.npmjs.org/react cache-miss
+63 http cache https://registry.npmjs.org/react 129ms (cache hit)
+64 silly packumentCache full:https://registry.npmjs.org/react set size:6531716 disposed:false
+65 silly fetch manifest react-dom@^16.8 || ^17.0 || ^18.0
+66 silly packumentCache full:https://registry.npmjs.org/react-dom cache-miss
+67 http cache https://registry.npmjs.org/react-dom 327ms (cache hit)
+68 silly packumentCache full:https://registry.npmjs.org/react-dom set size:8664930 disposed:false
+69 verbose stack Error: could not resolve
+69 verbose stack     at PlaceDep.failPeerConflict (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/place-dep.js:503:25)
+69 verbose stack     at new PlaceDep (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/place-dep.js:157:21)
+69 verbose stack     at #buildDepStep (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:933:18)
+69 verbose stack     at async Arborist.buildIdealTree (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/build-ideal-tree.js:170:7)
+69 verbose stack     at async Promise.all (index 1)
+69 verbose stack     at async Arborist.reify (/data/data/com.termux/files/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:110:5)
+69 verbose stack     at async Install.exec (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/commands/install.js:152:5)
+69 verbose stack     at async Npm.exec (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/npm.js:209:9)
+69 verbose stack     at async module.exports (/data/data/com.termux/files/usr/lib/node_modules/npm/lib/cli/entry.js:67:5)
+70 error code ERESOLVE
+71 error ERESOLVE could not resolve
+72 error
+73 error While resolving: vaul@0.9.9
+73 error Found: react@19.2.4[2m[22m
+73 error [2mnode_modules/react[22m
+73 error   [95mpeer[39m react@">=16.8.0" from @floating-ui/react-dom@2.1.7[2m[22m
+73 error   [2mnode_modules/@floating-ui/react-dom[22m
+73 error     @floating-ui/react-dom@"^2.0.0" from @radix-ui/react-popper@1.2.1[2m[22m
+73 error     [2mnode_modules/@radix-ui/react-popper[22m
+73 error       @radix-ui/react-popper@"1.2.1" from @radix-ui/react-hover-card@1.1.4[2m[22m
+73 error       [2mnode_modules/@radix-ui/react-hover-card[22m
+73 error         @radix-ui/react-hover-card@"1.1.4" from the root project
+73 error       4 more (@radix-ui/react-menu, @radix-ui/react-popover, ...)
+73 error   [95mpeer[39m react@"^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc" from @radix-ui/react-accordion@1.2.2[2m[22m
+73 error   [2mnode_modules/@radix-ui/react-accordion[22m
+73 error     @radix-ui/react-accordion@"1.2.2" from the root project
+73 error   72 more (@radix-ui/react-alert-dialog, @radix-ui/react-arrow, ...)
+73 error
+73 error Could not resolve dependency:
+73 error [95mpeer[39m react@"^16.8 || ^17.0 || ^18.0" from vaul@0.9.9[2m[22m
+73 error [2mnode_modules/vaul[22m
+73 error   vaul@"^0.9.6" from the root project
+73 error
+73 error Conflicting peer dependency: react@18.3.1[2m[22m
+73 error [2mnode_modules/react[22m
+73 error   [95mpeer[39m react@"^16.8 || ^17.0 || ^18.0" from vaul@0.9.9[2m[22m
+73 error   [2mnode_modules/vaul[22m
+73 error     vaul@"^0.9.6" from the root project
+73 error
+73 error Fix the upstream dependency conflict, or retry
+73 error this command with --force or --legacy-peer-deps
+73 error to accept an incorrect (and potentially broken) dependency resolution.
+74 error
+74 error
+74 error For a full report see:
+74 error /data/data/com.termux/files/home/.npm/_logs/2026-03-05T06_43_15_969Z-eresolve-report.txt
+75 silly unfinished npm timer reify 1772693001458
+76 silly unfinished npm timer reify:loadTrees 1772693001484
+77 silly unfinished npm timer idealTree:buildDeps 1772693004755
+78 silly unfinished npm timer idealTree:node_modules/vaul 1772693007677
+79 verbose cwd /data/data/com.termux/files/home/portfolio
+80 verbose os Linux 4.9.227-perf-23850358
+81 verbose node v24.13.0
+82 verbose npm  v11.11.0
+83 verbose exit 1
+84 verbose code 1
+85 error A complete log of this run can be found in: /data/data/com.termux/files/home/.npm/_logs/2026-03-05T06_43_15_969Z-debug-0.log
